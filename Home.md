@@ -68,7 +68,7 @@ d)  MX -Remote Webapplication
 
 It  is   the  RemoteWebapplication  using  ??????  concepts
 
-eg) ??????
+eg) ?????? (This programming language will be introduced later)
 
 
 
